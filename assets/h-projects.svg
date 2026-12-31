@@ -1,4 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 64" width="900" role="img" aria-label="PROJECTS">
-<style>text{font-family:Georgia,'Times New Roman',serif}.l{stroke-dasharray:1;animation:d 2s ease-out backwards}@keyframes d{from{stroke-dashoffset:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><linearGradient id="g"><stop stop-color="#0f1623"/><stop offset=".5" stop-color="#172133"/><stop offset="1" stop-color="#0f1623"/></linearGradient></defs>
-<rect width="900" height="64" rx="12" fill="url(#g)"/><text x="450" y="35" font-size="22" fill="#f4f6f9" text-anchor="middle" letter-spacing="4">PROJECTS</text><path class="l" pathLength="1" d="M410 50H490" stroke="#7aa2d6" fill="none"/></svg>
