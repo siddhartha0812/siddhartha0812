@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 42" width="160" role="img" aria-label="GeeksforGeeks">
+<style>text{font-family:Georgia,'Times New Roman',serif}.l{stroke-dasharray:1;animation:d 2s ease-out backwards}@keyframes d{from{stroke-dashoffset:1}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<defs><linearGradient id="g"><stop stop-color="#0f1623"/><stop offset=".5" stop-color="#172133"/><stop offset="1" stop-color="#0f1623"/></linearGradient></defs>
+<rect width="160" height="42" rx="12" fill="url(#g)"/><text x="80" y="27" font-size="16" fill="#d5deea" text-anchor="middle">GeeksforGeeks</text><path class="l" pathLength="1" d="M50 34H110" stroke="#7aa2d6" fill="none"/></svg>
