@@ -54,7 +54,7 @@
 <img src="./assets/h-connect.svg" width="100%" alt="CONNECT">
 
 <a href="https://siddharthaverma.vercel.app/"><img src="./assets/link-0.svg" width="18%" alt="Portfolio"></a>
-<a href="https://drive.google.com/file/d/11B4V_Xy7Q4K55eVfDNP9hobPnE13SP0j/view?usp=sharing"><img src="./assets/link-1.svg" width="18%" alt="Resume"></a>
+<a href="https://drive.google.com/file/d/1YVJygQH_SPnrJD17F5XW-3Ypa4eisIAz/view?usp=sharing"><img src="./assets/link-1.svg" width="18%" alt="Resume"></a>
 <a href="https://linkedin.com/in/siddharthav08"><img src="./assets/link-2.svg" width="18%" alt="LinkedIn"></a>
 <a href="https://leetcode.com/u/siddharthav08/"><img src="./assets/link-3.svg" width="18%" alt="LeetCode"></a>
 <a href="mailto:siddharthaverma0810@gmail.com"><img src="./assets/link-4.svg" width="18%" alt="Email"></a>
